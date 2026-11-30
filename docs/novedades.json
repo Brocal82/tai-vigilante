@@ -1,7 +1,21 @@
 {
  "version": 1,
- "actualizado": "2026-11-29T15:42:37+01:00",
+ "actualizado": "2026-11-30T18:41:58+01:00",
  "items": [
+  {
+   "id": "INAP:https://www.inap.es/es/noticias/tai-crj-resolucion-relacion-provisional-personas-admitidas-y-excluidas",
+   "fuente": "INAP",
+   "titulo": "TAI -CRJ Resolución relación provisional personas admitidas y excluidas",
+   "resumen": "Se ha publicado en el Portal Web del INAP:Resolución de 24 de noviembre de 2026, del Instituto Nacional de Administración Pública, O.A., por la que se aprueba la relación provisional de personas admitidas y excluidas, se anuncia el lugar de celebración del ejercicio único y se designa al Tribunal calificador de los procesos selectivos de acceso en el Cuerpo de Técnicos Auxiliares de Informática, e",
+   "url": "https://www.inap.es/TAI%20-CRJ%20Resoluci%C3%B3n%20relaci%C3%B3n%20provisional%20personas%20admitidas%20y%20excluidas",
+   "fecha": "2026-11-30",
+   "categoria": "Lista de admitidos y excluidos",
+   "grupo": "convocatorias",
+   "nivel": "urgente",
+   "canal": "proceso",
+   "detectado": "2026-11-30T18:41:58+01:00",
+   "avisado": true
+  },
   {
    "id": "BOE-A-2026-25022",
    "fuente": "BOE",
