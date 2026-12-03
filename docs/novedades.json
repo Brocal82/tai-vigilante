@@ -1,7 +1,30 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T18:41:58+01:00",
+ "actualizado": "2026-12-03T09:34:56+01:00",
  "items": [
+  {
+   "id": "BOE-A-2026-25356",
+   "fuente": "BOE",
+   "seccion": "1",
+   "organismo": "CONSEJO GENERAL DEL PODER JUDICIAL",
+   "titulo": "Acuerdo de 25 de noviembre de 2026, del Pleno del Consejo General del Poder Judicial, sobre adaptación del derecho a la reducción de jornada de los miembros de la Carrera Judicial, como consecuencia de las modificaciones introducidas al artículo 49, letra e) del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25356",
+   "url_pdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25356.pdf",
+   "fecha": "2026-12-03",
+   "categoria": "Norma del temario modificada",
+   "grupo": "normativa",
+   "nivel": "informativo",
+   "canal": "norma",
+   "normas": [
+    "Real Decreto Legislativo 5/2015",
+    "Real Decreto-ley 5/2015"
+   ],
+   "temas_posiblemente_afectados": [
+    104
+   ],
+   "detectado": "2026-12-03T09:34:56+01:00",
+   "avisado": true
+  },
   {
    "id": "INAP:https://www.inap.es/es/noticias/tai-crj-resolucion-relacion-provisional-personas-admitidas-y-excluidas",
    "fuente": "INAP",
