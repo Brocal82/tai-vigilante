@@ -1,22 +1,22 @@
 {
  "version": 1,
- "ultima_ok": "2026-12-16T17:27:46+01:00",
- "ultima_fecha_boe": "2026-12-16",
+ "ultima_ok": "2026-12-17T13:01:49+01:00",
+ "ultima_fecha_boe": "2026-12-17",
  "fuentes": {
   "BOE": {
    "ok": true,
-   "ultima_ok": "2026-12-16T17:27:46+01:00",
+   "ultima_ok": "2026-12-17T13:01:49+01:00",
    "error": null,
-   "revisados": 774
+   "revisados": 232
   },
   "INAP": {
    "ok": true,
-   "ultima_ok": "2026-12-16T17:27:46+01:00",
+   "ultima_ok": "2026-12-17T13:01:49+01:00",
    "error": null,
    "revisados": 15
   }
  },
  "errores_consecutivos": 0,
- "ultima_ok_dia": "2026-12-16",
- "ultima_ejecucion": "2026-12-16T17:27:46+01:00"
+ "ultima_ok_dia": "2026-12-17",
+ "ultima_ejecucion": "2026-12-17T13:01:49+01:00"
 }
