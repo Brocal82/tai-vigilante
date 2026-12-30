@@ -4,19 +4,19 @@
  "ultima_fecha_boe": "2026-12-29",
  "fuentes": {
   "BOE": {
-   "ok": true,
+   "ok": false,
    "ultima_ok": "2026-12-29T16:32:55+01:00",
-   "error": null,
+   "error": "No se pudo descargar https://www.boe.es/datosabiertos/api/boe/sumario/20261230: <urlopen error timed out>",
    "revisados": 220
   },
   "INAP": {
    "ok": true,
-   "ultima_ok": "2026-12-29T16:32:55+01:00",
+   "ultima_ok": "2026-12-30T14:20:43+01:00",
    "error": null,
    "revisados": 15
   }
  },
- "errores_consecutivos": 0,
+ "errores_consecutivos": 1,
  "ultima_ok_dia": "2026-12-29",
- "ultima_ejecucion": "2026-12-29T16:32:55+01:00"
+ "ultima_ejecucion": "2026-12-30T14:20:43+01:00"
 }
